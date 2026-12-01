@@ -1,0 +1,10 @@
+[
+  {"id": "post_01", "platform": "reddit", "author": "user_alpha", "target": "user_beta", "lang": "en", "text": "AI breakthroughs in healthcare diagnostics are saving lives every single day! Amazing progress.", "label": 0},
+  {"id": "post_02", "platform": "youtube", "author": "user_beta", "target": "user_gamma", "lang": "en", "text": "URGENT SHARE NOW!! Drinking boiled lemon water cures all viral infections in 2 hours!!", "label": 1},
+  {"id": "post_03", "platform": "reddit", "author": "user_gamma", "target": "user_alpha", "lang": "en", "text": "Peer-reviewed clinical trials show mRNA vaccines reduce severe hospitalization by over 90%.", "label": 0},
+  {"id": "post_04", "platform": "youtube", "author": "user_delta", "target": "user_beta", "lang": "en", "text": "BREAKING FAKE NEWS: Government secretly replacing all currency with expired gift cards tomorrow!!", "label": 1},
+  {"id": "post_05", "platform": "reddit", "author": "user_epsilon", "target": "user_alpha", "lang": "es", "text": "La energia solar y eolica estan transformando la red electrica en toda Europa.", "label": 0},
+  {"id": "post_06", "platform": "youtube", "author": "user_zeta", "target": "user_delta", "lang": "en", "text": "SHOCKING SECRET: 5G towers control human thoughts and cause instant memory loss!!", "label": 1},
+  {"id": "post_07", "platform": "reddit", "author": "user_alpha", "target": "user_epsilon", "lang": "en", "text": "Open-source transformer models allow researchers to run sentiment and topic modeling locally.", "label": 0},
+  {"id": "post_08", "platform": "youtube", "author": "user_eta", "target": "user_beta", "lang": "en", "text": "MIRACLE CURE: Eating raw garlic at midnight makes you 100% immune to all diseases forever!!", "label": 1}
+]
